@@ -6,11 +6,18 @@ body {
   margin: 0;
   font-family: Verdana, sans-serif;
   line-height: 1.5;
+  background-color: #F4F4F5;
+  color: #1F2933;
 }
 
 header {
   padding: 10px 40px;
   gap: 10px;
+  background-color: #111827;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
 }
 
 #logo {
@@ -45,6 +52,11 @@ h2 {
   font-weight: bold;
   text-decoration: none;
   cursor: pointer;
+  background-color: #FF5A1F;
+}
+
+.gomb:hover {
+  background-color: #C2410C;
 }
 
 .hos {
@@ -52,6 +64,9 @@ h2 {
   border-radius: 12px;
   color: white;
   text-align: center;
+  background-image: url(./hatter.jpg);
+  background-size: cover;
+  background-position: center;
 }
 
 .hos h1 {
@@ -85,6 +100,9 @@ h2 {
   background-color: white;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .urlapdoboz h1 {
@@ -103,6 +121,7 @@ select {
   border: 1px solid #9CA3AF;
   border-radius: 6px;
   font: inherit;
+  width: 100%;
 }
 
 .jelolo {
@@ -130,4 +149,31 @@ footer {
   color: white;
   text-align: center;
   font-size: 85%;
+  background-color: #111827;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.termekek {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .termekek {
+    grid-template-columns: 1fr;
+  }
+
+  .hos h1 {
+    font-size: 1.6em;
+  }
 }
