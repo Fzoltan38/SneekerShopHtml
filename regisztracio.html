@@ -21,22 +21,39 @@
         <div class="urlapdoboz">
             <h1>Regisztráció</h1>
             <form action="#" method="post">
+                <label for="nev">Felhasználónév</label>
+                <input type="text" required>
 
+                <label for="email">Email-cím</label>
+                <input type="email" required>
+
+                <label for="jelszo">Jelszó (legalább 8 karakter)</label>
+                <input type="password" minlength="8" required>
+
+                <label for="jelszo2">Jelszó újra</label>
+                <input type="password" minlength="8" required>
+
+                <label for="meret">Cipőméret</label>
+                <select name="meret" id="meret">
+                    <option value="40">40</option>
+                    <option value="41">41</option>
+                    <option value="42">42</option>
+                    <option value="43">43</option>
+                    <option value="44">44</option>
+                    <option value="45">45</option>
+                </select>
+
+                <p class="jelolo">
+                    <input type="checkbox" required>
+                    <label for="adatkezles">Elfogadom az adatkezelési tájékoztatót</label>
+                </p>
+
+                <button type="submit" class="gomb">Regisztráció</button>
             </form>
+
+            <p>Már van fiókod?<a href="./bejelentkezes.html">Jelentkezz be!</a></p>
         </div>
 
-
-        Teljes név
-        E-mail cím
-        Jelszó (legalább 8 karakter)
-        Jelszó újra
-        Cipőméret
-        40
-        41
-        42
-        43
-        44
-        45
         Elfogadom az adatkezelési tájékoztatót
         Regisztráció
 
