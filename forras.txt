@@ -1,0 +1,58 @@
+=== MINDEN OLDAL ===
+
+Lábléc:
+© 2026 SneakerZóna – Minden jog fenntartva.
+
+=== index.html ===
+
+Lépj szintet minden lépéssel!
+
+Eredeti stílus, kényelmes viselet és friss modellek egy helyen. Jelentkezz be a fiókodba, vagy regisztrálj, és vásárolj tagként!
+
+Még nincs fiókod? Regisztrálj!
+
+Népszerű modellek
+
+Street Runner
+29 990 Ft
+
+Cloud High
+36 990 Ft
+
+Retro Court
+24 990 Ft
+
+Miért érdemes regisztrálni?
+
+10% kedvezmény az első rendelésből ; Értesítés az új kollekciókról ; Gyorsabb vásárlás mentett adatokkal ; Követhető rendelések
+
+=== bejelentkezes.html ===
+
+Bejelentkezés
+
+E-mail cím
+Jelszó
+Maradjak bejelentkezve
+Bejelentkezés
+
+Még nincs fiókod? Regisztrálj!
+
+=== regisztracio.html ===
+
+Regisztráció
+
+Teljes név
+E-mail cím
+Jelszó (legalább 8 karakter)
+Jelszó újra
+Cipőméret
+40
+41
+42
+43
+44
+45
+Elfogadom az adatkezelési tájékoztatót
+Regisztráció
+
+Már van fiókod? Jelentkezz be!
