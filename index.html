@@ -31,25 +31,33 @@
 
 
         <h2>Népszerű modellek</h2>
-        <div class="termekek">
-            <article class="kartya">
-                <img src="./cipo1.jpg" alt="Street Runner" title="Street Runner">
-                <h3>Street Runner</h3>
-                <p class="ar">29 990 Ft</p>
-            </article>
+        <div class="termekek"></div>
+
+        <template id="kartyaSablon">
 
             <article class="kartya">
-                <img src="./cipo2.jpg" alt=" Cloud High" title=" Cloud High">
-                <h3> Cloud High</h3>
-                <p class="ar">36 990 Ft</p>
+                <img src="" alt="" title="">
+                <h3></h3>
+                <p class="ar"></p>
             </article>
 
-            <article class="kartya">
-                <img src="./cipo3.jpg" alt=" Retro Court" title=" Retro Court">
-                <h3> Retro Court</h3>
-                <p class="ar">24 990 Ft</p>
-            </article>
-        </div>
+            <div class="tag">
+                <label>Méret</label>
+                <select class="meret">
+                    <option>40</option>
+                    <option>41</option>
+                    <option>42</option>
+                    <option>43</option>
+                    <option>44</option>
+                    <option>45</option>
+                </select>
+            </div>
+
+            <label>Darab</label>
+            <input type="number" class="darab" value="1" min="1" max="10">
+
+            <button class="gomb">Megrendelem</button>
+        </template>
 
         <h2>Miért érdemes regisztrálni?</h2>
         <ul class="elonyok">
