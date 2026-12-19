@@ -23,18 +23,18 @@
     <main>
         <div class="urlapdoboz">
             <h1>Regisztráció</h1>
-            <form onsubmit="regisztralas()">
+            <form onsubmit="regisztralas(event)">
                 <label for="nev">Felhasználónév</label>
-                <input type="text" required>
+                <input type="text" id="nev" name="nev" required>
 
                 <label for="email">Email-cím</label>
-                <input type="email" required>
+                <input type="email" id="email" name="email" required>
 
                 <label for="jelszo">Jelszó (legalább 8 karakter)</label>
-                <input type="password" minlength="8" required>
+                <input type="password" id="jelszo" name="jelszo" minlength="8" required>
 
                 <label for="jelszo2">Jelszó újra</label>
-                <input type="password" minlength="8" required>
+                <input type="password" id="jelszo2" name="jelszo2" minlength="8" required>
 
                 <label for="meret">Cipőméret</label>
                 <select name="meret" id="meret">
@@ -67,7 +67,7 @@
         &copy; 2026 SneakerZóna – Minden jog fenntartva.
     </footer>
 
-    <script src="regisztracio.js"></script>
+    <script src="./regisztracio.js"></script>
 </body>
 
 </html>
